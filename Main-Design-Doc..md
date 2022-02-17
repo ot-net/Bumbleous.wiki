@@ -17,10 +17,10 @@ Team:
 
 No-team, unless someone willing to collaborate and help me volunteerly to develop this project.
 
-Tech Lead:
-Authors: Goktug Erol (https://www.github.com/Cyber9unk | https://cyber9unk.weebly.com | arch_devs@protonmail.com )
-Reviewers: Goktug Erol (https://www.github.com/Cyber9unk ||https://cyber9unk.weebly.com | arch_devs@protonmail.com)
-UI : Goktug Erol (https://www.github.com/Cyber9unk | https://cyber9unk.weebly.com | arch_devs@protonmail.com )
+- Tech Lead: N/A
+- Authors: Goktug Erol (https://www.github.com/Cyber9unk | https://cyber9unk.weebly.com | arch_devs@protonmail.com )
+- Reviewers: Goktug Erol (https://www.github.com/Cyber9unk ||https://cyber9unk.weebly.com | arch_devs@protonmail.com)
+- UI : Goktug Erol (https://www.github.com/Cyber9unk | https://cyber9unk.weebly.com | arch_devs@protonmail.com )
 
 Communication and Project Management:
 
